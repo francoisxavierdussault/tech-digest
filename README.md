@@ -3,6 +3,8 @@
 An automated service tracking top industry discussions, architecture write-ups, and developer news.
 
 ### Recent Archives
+- [2026-12-04](digests/2026-12-04.md)
+- [2026-12-03](digests/2026-12-03.md)
 - [2026-11-26](digests/2026-11-26.md)
 - [2026-11-25](digests/2026-11-25.md)
 - [2026-11-24](digests/2026-11-24.md)
